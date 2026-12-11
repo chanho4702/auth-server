@@ -1,3 +1,16 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workbase-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workbase-wordmark-light.svg" alt="WorkBase" height="56"></picture>
+
+**플랫폼 코어 — Keycloak 위임 로그인과 자체 JWT 발급**
+
+<a href="https://github.com/chanho4702"><img src="https://img.shields.io/badge/part_of-Work-8FAEFF?style=flat-square&labelColor=121826" alt="part of Work"></a>
+<img src="https://img.shields.io/badge/WorkBase-auth-4F63D8?style=flat-square&labelColor=121826" alt="WorkBase auth">
+
+</div>
+
+---
+
 # auth-server
 
 [![CI](https://github.com/chanho4702/auth-server/actions/workflows/ci.yml/badge.svg)](https://github.com/chanho4702/auth-server/actions/workflows/ci.yml)
